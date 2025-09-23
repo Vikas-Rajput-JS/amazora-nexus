@@ -14,13 +14,13 @@ import { FBAInventoryAPI } from './modules/fba';
 import { CatalogAPI } from './modules/catalog';
 
 /**
- * Amzora Nexus - Amazon Selling Partner API Client
+ * Amazora Nexus - Amazon Selling Partner API Client
  * Modern, secure Node.js client for Amazon SP-API
  * 
  * ⚠️ SECURITY WARNING: This package is designed for SERVER-SIDE use only.
  * Never expose AWS credentials or access tokens to client-side code.
  */
-export class AmzoraNexus {
+export class AmazoraNexus {
   private readonly config: SPAPIConfig;
   private readonly lwaAuth: LWAAuth;
   private readonly aws4Signer: AWS4Signer;
@@ -358,8 +358,8 @@ export { AWS4Signer } from './auth/aws4';
 export * from './modules';
 
 // Default export
-export default AmzoraNexus;
+export default AmazoraNexus;
 
 // Backward compatibility aliases
-export { AmzoraNexus as AmazonFlow };
-export { AmzoraNexus as AmazonSPAPI };
+export { AmazoraNexus as AmazonFlow };
+export { AmazoraNexus as AmazonSPAPI };

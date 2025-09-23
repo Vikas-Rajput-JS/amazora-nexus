@@ -1,6 +1,6 @@
-# Testing Amzora Nexus with Live Credentials
+# Testing Amazora Nexus with Live Credentials
 
-This guide will help you test Amzora Nexus with your actual Amazon SP-API credentials.
+This guide will help you test Amazora Nexus with your actual Amazon SP-API credentials.
 
 ## 🔐 Setting Up Credentials
 
@@ -104,7 +104,7 @@ The live test will:
 A successful test should show:
 
 ```
-🌟 Amzora Nexus - Live Credentials Test
+🌟 Amazora Nexus - Live Credentials Test
 =====================================
 ✅ All required environment variables found
 📍 Region: us-east-1

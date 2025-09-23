@@ -1,6 +1,6 @@
 import { AmzoraNexus, SPAPIConfig } from '../src/index';
 
-describe('Amzora Nexus Client', () => {
+describe('Amazora Nexus Client', () => {
   let config: SPAPIConfig;
   let client: AmzoraNexus;
 

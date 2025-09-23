@@ -1,4 +1,4 @@
-import { AmzoraNexus, SPAPIConfig } from './src/index';
+import { AmazoraNexus, SPAPIConfig } from './src/index';
 
 // Load environment variables
 require('dotenv').config();
@@ -67,7 +67,7 @@ async function testLiveCredentials() {
   
   try {
     // Create Amzora Nexus client
-    const amzora = new AmzoraNexus(config);
+    const amzora = new AmazoraNexus(config);
     console.log(amzora)
     console.log('\n🔐 Testing Authentication...');
     

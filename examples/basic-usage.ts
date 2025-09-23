@@ -1,4 +1,4 @@
-import { AmzoraNexus, SPAPIConfig } from 'amzora-nexus';
+import { AmzoraNexus, SPAPIConfig } from 'amazora-nexus';
 
 // Example configuration
 const config: SPAPIConfig = {
@@ -13,14 +13,14 @@ const config: SPAPIConfig = {
 
 async function main() {
   try {
-    // Create Amzora Nexus client
-    const amzora = new AmzoraNexus(config);
+    // Create Amazora Nexus client
+    const amazora = new AmzoraNexus(config);
     
-    console.log('🌟 Amzora Nexus - Amazon SP-API Client Example');
+    console.log('🌟 Amazora Nexus - Amazon SP-API Client Example');
     console.log('=====================================');
     
     // Check authentication
-    if (amzora.isAuthenticated()) {
+    if (amazora.isAuthenticated()) {
       console.log('✅ Client is authenticated');
     } else {
       console.log('❌ Client authentication failed');
@@ -30,7 +30,7 @@ async function main() {
     // Example 1: Get orders
     console.log('\n📦 Fetching orders...');
     try {
-      const orders = await amzora.orders.getOrders({
+      const orders = await amazora.orders.getOrders({
         marketplaceIds: ['ATVPDKIKX0DER'],
         createdAfter: '2024-01-01T00:00:00Z',
         maxResultsPerPage: 10,
@@ -51,7 +51,7 @@ async function main() {
     // Example 2: Get inventory
     console.log('\n📊 Fetching inventory...');
     try {
-      const inventory = await amzora.fbaInventory.getInventorySummaries({
+      const inventory = await amazora.fbaInventory.getInventorySummaries({
         marketplaceIds: ['ATVPDKIKX0DER'],
         granularityType: 'Marketplace',
         granularityId: 'ATVPDKIKX0DER',
@@ -73,7 +73,7 @@ async function main() {
     // Example 3: Create a report
     console.log('\n📋 Creating report...');
     try {
-      const report = await amzora.reports.createReport({
+      const report = await amazora.reports.createReport({
         reportType: 'GET_MERCHANT_LISTINGS_ALL_DATA',
         marketplaceIds: ['ATVPDKIKX0DER'],
       });
@@ -83,13 +83,13 @@ async function main() {
       });
       
       // Note: In a real application, you would wait for the report to complete
-      // and then download it using amzora.reports.getReportContent()
+      // and then download it using amazora.reports.getReportContent()
     } catch (error) {
       console.log('❌ Error creating report:', error.message);
     }
     
     // Example 4: Check rate limits
-    const rateLimitInfo = amzora.getRateLimitInfo();
+    const rateLimitInfo = amazora.getRateLimitInfo();
     if (rateLimitInfo) {
       console.log('\n⏱️ Rate Limit Info:', {
         remaining: rateLimitInfo.remaining,

@@ -1,7 +1,7 @@
 {
-  "name": "amzora-nexus",
-  "version": "2.1.1",
-  "description": "🌟 Amzora Nexus - Modern, secure Amazon SP-API client for Node.js with TypeScript support",
+  "name": "amazora-nexus",
+  "version": "2.1.3",
+  "description": "🌟 Amazora Nexus - Modern, secure Amazon SP-API client for Node.js with TypeScript support",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
@@ -43,9 +43,9 @@
     "url": "https://github.com/Vikas-Rajput-JS/amazora-nexus.git"
   },
   "bugs": {
-    "url": "https://github.com/Vikas-Rajput-JS/amzora-nexus/issues"
+    "url": "https://github.com/Vikas-Rajput-JS/amazora-nexus/issues"
   },
-  "homepage": "https://github.com/Vikas-Rajput-JS/amzora-nexus#readme",
+  "homepage": "https://github.com/Vikas-Rajput-JS/amazora-nexus#readme",
   "engines": {
     "node": ">=16.0.0"
   },

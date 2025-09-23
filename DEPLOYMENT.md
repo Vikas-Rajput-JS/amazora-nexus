@@ -1,4 +1,4 @@
-# 🚀 AmzoraNexus - Deployment Ready
+# 🚀 AmazoraNexus - Deployment Ready
 
 ## ✅ Project Status: READY FOR DEPLOYMENT
 
@@ -28,9 +28,9 @@
 
 ### 🚀 Usage:
 ```typescript
-import { AmzoraNexus } from 'amzora-nexus';
+import { AmazoraNexus } from 'amazora-nexus';
 
-const client = new AmzoraNexus({
+const client = new AmazoraNexus({
   accessKeyId: 'YOUR_AWS_ACCESS_KEY',
   secretAccessKey: 'YOUR_AWS_SECRET_KEY',
   region: 'us-east-1',
