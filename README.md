@@ -11,7 +11,7 @@ A modern, secure, and comprehensive Node.js client for Amazon Selling Partner AP
 - 🔒 **Secure**: Server-side only, never exposes credentials
 - 🚀 **Modern**: Built with TypeScript and modern Node.js features
 - 📦 **Comprehensive**: Full coverage of SP-API endpoints
-- 🔄 **Auto-retry**: Built-in retry logic with exponential backoff
+- 🔄 **Simple**: Clean, minimal implementation without external dependencies
 - 📊 **Rate Limiting**: Automatic rate limit handling
 - 🎯 **Type Safe**: Full TypeScript definitions for all API responses
 - 🔧 **Flexible**: Easy to extend and customize
@@ -22,6 +22,15 @@ A modern, secure, and comprehensive Node.js client for Amazon Selling Partner AP
 ```bash
 npm install amzora-nexus
 ```
+
+## Authentication
+
+AmzoraNexus uses a simplified authentication approach that matches your existing working implementation:
+
+- **Endpoint**: `https://api.amazon.com/auth/O2/token`
+- **Method**: Direct refresh token flow using axios and qs
+- **No External Dependencies**: Only uses core packages (axios, qs, aws4)
+- **Automatic Token Management**: Handles token caching and refresh automatically
 
 ## Quick Start
 
