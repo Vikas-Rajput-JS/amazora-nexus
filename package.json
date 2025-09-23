@@ -1,6 +1,6 @@
 {
   "name": "amazora-nexus",
-  "version": "2.2.4",
+  "version": "2.2.5",
   "description": "🌟 Amazora Nexus - Modern, secure Amazon SP-API client for Node.js with TypeScript support",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

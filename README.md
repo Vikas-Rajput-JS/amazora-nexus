@@ -20,7 +20,7 @@ A modern, secure, and comprehensive Node.js client for Amazon Selling Partner AP
 ## Installation
 
 ```bash
-npm install amzora-nexus
+npm install amazora-nexus
 ```
 
 ## Authentication
@@ -282,7 +282,7 @@ import {
   InventorySummary, 
   CatalogItem,
   SPAPIResponse 
-} from 'amzora-nexus';
+} from 'amazora-nexus';
 
 // Type-safe responses
 const orders: SPAPIResponse<{ orders: Order[] }> = await amazora.orders.getOrders({
