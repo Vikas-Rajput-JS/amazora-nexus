@@ -304,9 +304,9 @@ MIT License - see LICENSE file for details.
 
 ## Support
 
-- 📖 [Documentation](https://github.com/Vikas-Rajput-JS/amzora-nexus#readme)
-- 🐛 [Issues](https://github.com/Vikas-Rajput-JS/amzora-nexus/issues)
-- 💬 [Discussions](https://github.com/Vikas-Rajput-JS/amzora-nexus/discussions)
+- 📖 [Documentation](https://github.com/Vikas-Rajput-JS/amazora-nexus#readme)
+- 🐛 [Issues](https://github.com/Vikas-Rajput-JS/amazora-nexus/issues)
+- 💬 [Discussions](https://github.com/Vikas-Rajput-JS/amazora-nexus/discussions)
 
 ## Changelog
 
